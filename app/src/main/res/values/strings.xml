@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">API Pulse</string>
+    <string name="nav_dashboard">工作台</string>
+    <string name="nav_studio">调试台</string>
+    <string name="nav_collections">接口集</string>
+    <string name="nav_environments">环境</string>
+    <string name="nav_settings">设置</string>
+    <string name="cd_hero_banner">API 服务状态工作台横幅</string>
+    <string name="cd_empty_endpoints">暂无接口节点示意图</string>
+    <string name="cd_send_request">发送请求</string>
+    <string name="cd_save_endpoint">保存接口</string>
+    <string name="cd_copy_response">复制响应内容</string>
+    <string name="cd_toggle_pin">置顶到工作台</string>
+    <string name="cd_delete_item">删除</string>
+    <string name="cd_add_item">新增</string>
+</resources>

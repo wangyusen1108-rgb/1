@@ -1,0 +1,6 @@
+{
+  "name": "API Pulse",
+  "description": "集成了自定义 API 环境配置、实时请求调试、响应格式化预览与快捷接口工作台的移动端 API 客户端。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
